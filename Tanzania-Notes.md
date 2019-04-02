@@ -1,0 +1,16 @@
+Overall
+  - data reported monthly
+  - reported into one system and export available for each month
+  - 85 indicators (many of which are disaggregates)
+
+Standardization Notes and Questions
+  - renaming org hiearachy to align with MSD -> SNU1, PSNU 
+  - how to handle additional org units?
+  - keeping all agencies
+  - add OU name, `operatingunit`
+  - add reporting frequency
+  - change month to `dateasentered`
+  - keeping `partner` as it does not match `primepartner`
+  - include any "Total Numerators" or avoid all double counting?
+  - need to determine which indicators we're keeping and then standardize names
+
