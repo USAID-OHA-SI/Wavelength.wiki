@@ -14,5 +14,7 @@ Standardization Notes and Questions
   - include any "Total Numerators" or avoid all double counting?
     - Tanzania has HTS_TST and HTS_TST_POS -> is it easier for the user if we have HTS_TST with pos and neg (ie create HTS_TST_NEG)
   - need to determine which indicators we're keeping and then standardize names
+    - limited it to HTS_TST, HTS_TST_POS, HTS_INDEX, TX_LINK (custom), TX_NEW, TX_CURR, TX_PVLS
   - does index testing need to be duplicated as a HTS_TST modality? 
   - is index testing also counted under HTS_TST in their reporting?
+  - what is the best way to bring in mechanism IDs? ideally pull from DATIM API, but the partner names listed do not match `primepartner` or `implementingmechanismid`
