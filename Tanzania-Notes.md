@@ -10,6 +10,7 @@ Standardization Notes and Questions
   - add OU name, `operatingunit`
   - add reporting frequency
   - change month to `dateasentered`
+  - what to enter for `sex` for <15? -> left as `NA`
   - keeping `partner` as it does not match `primepartner`
   - include any "Total Numerators" or avoid all double counting?
     - Tanzania has HTS_TST and HTS_TST_POS -> is it easier for the user if we have HTS_TST with pos and neg (ie create HTS_TST_NEG)
