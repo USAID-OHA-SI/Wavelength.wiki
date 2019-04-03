@@ -15,3 +15,4 @@ Standardization Notes and Questions
     - Tanzania has HTS_TST and HTS_TST_POS -> is it easier for the user if we have HTS_TST with pos and neg (ie create HTS_TST_NEG)
   - need to determine which indicators we're keeping and then standardize names
   - does index testing need to be duplicated as a HTS_TST modality? 
+  - is index testing also counted under HTS_TST in their reporting?
