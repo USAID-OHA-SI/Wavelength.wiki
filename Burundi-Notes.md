@@ -4,4 +4,3 @@ Overall
   - it appears that the data is not raw -> it would be easier to work with their raw data as the indicator tabs are each slightly different structures
 
 Standardization Notes and Questions
-  - 
