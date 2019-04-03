@@ -1,7 +1,7 @@
 Overall
   - data reported monthly
   - reported into one system and export available for each month
-  - 85 indicators (many of which are disaggregates)
+  - [85 indicators](https://github.com/USAID-OHA-SI/Wavelength/blob/master/data-raw/ind_map_tza.csv) (many of which are disaggregates)
 
 Standardization Notes and Questions
   - renaming org hiearachy to align with MSD -> SNU1, PSNU 
