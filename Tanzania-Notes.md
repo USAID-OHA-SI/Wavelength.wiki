@@ -12,6 +12,6 @@ Standardization Notes and Questions
   - change month to `dateasentered`
   - keeping `partner` as it does not match `primepartner`
   - include any "Total Numerators" or avoid all double counting?
+    - Tanzania has HTS_TST and HTS_TST_POS -> is it easier for the user if we have HTS_TST with pos and neg (ie create HTS_TST_NEG)
   - need to determine which indicators we're keeping and then standardize names
-  - does index testing need to be duplicated as a HTS_TST modality?
-  - Tanzania has HTS_TST and HTS_TST_POS -> is it easier for the user if we have HTS_TST with pos and neg (ie create HTS_TST_NEG) 
+  - does index testing need to be duplicated as a HTS_TST modality? 
