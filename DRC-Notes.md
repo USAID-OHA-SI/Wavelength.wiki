@@ -9,3 +9,5 @@ Standardization Notes and Questions
   - don't think community is included: snu1 = `Province`, psnu = `Health Zone`, facility = Site (no uids)
   - Treat any "sites" where index testing is reported and its under community, that its HTS_INDEX_COM, otherwise HTS_INDEX_FAC
   - structured to import/export one file, but need to adjust so each partner's is combined
+  - add OU name, `operatingunit`
+  - add reporting frequency
