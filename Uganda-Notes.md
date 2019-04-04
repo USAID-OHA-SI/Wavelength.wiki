@@ -1,0 +1,3 @@
+Overall
+  - collected weekly from partners by site
+  - Uganda [submitted two Excel files](https://drive.google.com/drive/folders/1_3lmqXKE7y31zvV1h-LCm0rWiT0DarZr) for the country template collection process; a collection form and their dashboard. Both are inadequate to draw on for this project. If we relied on the template, it would require collecting 1,000 excel files each week (the Excel file contains 1 sheet with 7 unique tables aligned vertically on one tab. The dashboard contains disparate pivot tables that point to a external source. Ideally we would need to collect that merged file that the dashboard draws on. 
