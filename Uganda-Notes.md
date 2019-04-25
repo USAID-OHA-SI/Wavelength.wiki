@@ -2,7 +2,8 @@
   - collected weekly from partners by site
   - one sheet with all the indicators/disaggs by column. Weekly data by IMxSite is added by row
   - disaggs for HTS_TST
-  
+  - Data Structure change with submission 4/25
+
 ## Structure Notes and Questions
   - HTS_INDEX taken as a HTS_TST modality -> should this be restructured as HTS_INDEX or duplicated so there is both HTS_INDEX and HTS_TST Index modality?
   - Should HTS_TST_POS repeat tests be included?  
