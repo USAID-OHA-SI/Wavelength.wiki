@@ -9,7 +9,7 @@ Standardization Notes and Questions
   - keeping all agencies
   - add OU name, `operatingunit`
   - add reporting frequency
-  - change month to `dateasentered`
+  - change month to `date`
   - what to enter for `sex` for <15? -> left as `NA`
   - keeping `partner` as it does not match `primepartner`
   - include any "Total Numerators" or avoid all double counting?
