@@ -1,5 +1,5 @@
 Overall
-  - data reported monthly
+  - data reported monthly; weekly data available for the 241 surge sites
   - reported into one system and export available for each month
   - [85 indicators](https://github.com/USAID-OHA-SI/Wavelength/blob/master/data-raw/ind_map_tza.csv) (many of which are disaggregates)
 
