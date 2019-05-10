@@ -19,4 +19,5 @@ Standardization Notes and Questions
   - does index testing need to be duplicated as a HTS_TST modality? 
   - is index testing also counted under HTS_TST in their reporting?
   - what is the best way to bring in mechanism IDs? ideally pull from DATIM API, but the partner names listed do not match `primepartner` or `implementingmechanismid`
-  - including MMD -> TX_MMD
+  - including MMD -> TX_MMD, with a disagg of Period
+  - including same day initiations -> TX_SDI, with a disagg of Period
