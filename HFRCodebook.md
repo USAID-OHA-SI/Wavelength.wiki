@@ -14,7 +14,7 @@
 | mechanismid       | Implementing mechanism ID                                    | Implementing mechanism ID as it appears in DATIM; numbers only, XXXXX                   |
 | reporting_freq    | HFR reporting frequency                                      | Weekly/Monthly                                                                          |
 | indicator         | HFR indicators                                               | HTS_TST, HTS_TST_POS, TX_NEW, PrEP_NEW, VMMC_CIRC, TX_CURR, TX_MMD                      |
-| disaggregate      | HFR disaggregates                                            | Age/Sex and Period (if Age/Sex or Period does not exist, Total Numerator)               |
+| disaggregate      | HFR disaggregate type                                        | Age/Sex or Period (if Age/Sex or Period does not exist, Total Numerator)                |
 | agecoarse         | Coarse Age disaggregates                                     | <15, 15+, Unknown Age                                                                   |
 | agesemifine       | Semi Fine Age disaggregate                                   | <01, 01-09, 10-14, 15-19, 20-24, 25-29, 30-34, 35-39, 40-49, 50+                        |
 | sex               | Sex disaggregate                                             | Female, Male, Unknown Sex                                                               |
