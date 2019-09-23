@@ -19,7 +19,7 @@
 | otherdisaggregate | Other disaggregate not defined in the specific disaggregates | for Period: 1 month, 2, months, 3 months, 4-5 months, 6 months or more                  |
 | val               | HFR value reported for a given date                          | [positive number]                                                                       |
 
-**CALCULATED VARIABLE/COLUMNS**
+**HFRG CALCULATED VARIABLE/COLUMNS**
 
 | Variable Name      | Variable Label                                  | Values                                                  |
 |--------------------|-------------------------------------------------|---------------------------------------------------------|
